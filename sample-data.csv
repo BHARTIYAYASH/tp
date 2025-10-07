@@ -1,0 +1,11 @@
+customer_id,ticket_id,customer_name,customer_email,customer_age,customer_gender,product_purchased,date_of_purchase,ticket_type,ticket_subject,ticket_description,ticket_status,resolution,ticket_priority,chat_medium,first_response_time_hrs,customer_satisfaction_rating,actual_resolution_time_hrs,created_at,updated_at
+CUST001,TIK001,John Smith,john.smith@email.com,35,Male,Premium Plan,2024-01-15,Technical,Login Issues,Unable to access account,Resolved,Password reset provided,High,Email,2.5,4,8.5,2024-01-20,2024-01-21
+CUST002,TIK002,Sarah Johnson,sarah.j@email.com,28,Female,Basic Plan,2024-01-10,Billing,Payment Failed,Credit card declined,Resolved,Updated payment method,Medium,Chat,1.2,5,4.8,2024-01-18,2024-01-18
+CUST003,TIK003,Mike Brown,mike.brown@email.com,42,Male,Enterprise Plan,2024-01-05,Feature Request,API Access,Need API documentation,Resolved,Documentation sent,Low,Email,4.1,4,12.3,2024-01-19,2024-01-20
+CUST004,TIK004,Emma Wilson,emma.wilson@email.com,31,Female,Premium Plan,2024-01-12,Technical,Performance Issue,App running slowly,Open,Investigating,High,Phone,0.8,3,25.6,2024-01-21,2024-01-22
+CUST005,TIK005,David Lee,david.lee@email.com,29,Male,Basic Plan,2024-01-08,Billing,Refund Request,Want to cancel subscription,Resolved,Refund processed,Medium,Chat,3.2,4,6.7,2024-01-17,2024-01-18
+CUST006,TIK006,Lisa Garcia,lisa.garcia@email.com,38,Female,Enterprise Plan,2024-01-03,Technical,Integration Issue,Third party API not working,In Progress,Working with vendor,High,Email,5.4,2,48.2,2024-01-16,2024-01-23
+CUST007,TIK007,Robert Taylor,robert.taylor@email.com,45,Male,Premium Plan,2024-01-14,General,Account Update,Change contact information,Resolved,Profile updated,Low,Chat,1.8,5,2.1,2024-01-22,2024-01-22
+CUST008,TIK008,Jennifer Davis,jennifer.davis@email.com,33,Female,Basic Plan,2024-01-11,Technical,Mobile App Crash,App crashes on startup,Resolved,App update released,Medium,Email,6.1,4,18.9,2024-01-20,2024-01-21
+CUST009,TIK009,Chris Anderson,chris.anderson@email.com,26,Male,Premium Plan,2024-01-09,Feature Request,Export Feature,Need data export option,Open,Feature request logged,Low,Phone,2.3,3,72.5,2024-01-18,2024-01-25
+CUST010,TIK010,Amanda White,amanda.white@email.com,41,Female,Enterprise Plan,2024-01-06,Billing,Invoice Question,Incorrect billing amount,Resolved,Billing corrected,Medium,Chat,1.5,5,5.2,2024-01-19,2024-01-19
